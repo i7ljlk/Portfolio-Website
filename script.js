@@ -141,6 +141,7 @@ document.addEventListener('DOMContentLoaded', () => {
     setupSlideshow('app-slideshow');
     setupSlideshow('houses-slideshow');
     setupSlideshow('staad-slideshow');
+    setupSlideshow('revit-slideshow');
 
     // Modal Logic
     const modal = document.getElementById('project-modal');
